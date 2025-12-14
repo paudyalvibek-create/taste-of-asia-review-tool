@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Taste of Asia – Review Reply Tool</title>
+  <meta name="description" content="Internal staff tool: generate Polish replies to customer reviews using the Taste of Asia Review Reply Agent." />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111826;
+      --muted:#94a3b8;
+      --text:#e5e7eb;
+      --accent:#dc143c;
+      --border:rgba(148,163,184,.18);
+      --shadow: 0 12px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      color:var(--text);
+      background:#0b0f14;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+    }
+    .wrap{
+      width:min(980px, 100%);
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+    }
+    @media (max-width: 900px){
+      .wrap{grid-template-columns: 1fr;}
+    }
+    .card{
+      background:#111826;
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    header{
+      padding:22px;
+      border-bottom:1px solid var(--border);
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    .logo img{
+      height:48px;
+    }
+    h1{
+      margin:0;
+      font-size:18px;
+    }
+    .subtitle{
+      margin-top:4px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    main{padding:22px;}
+    .btn{
+      display:inline-block;
+      background:var(--accent);
+      color:white;
+      text-decoration:none;
+      padding:14px 18px;
+      border-radius:12px;
+      font-weight:700;
+      margin-top:14px;
+    }
+    .rules{
+      padding:22px;
+    }
+    ul{padding-left:18px;}
+    li{margin:8px 0;}
+    .muted{color:var(--muted);font-size:13px;}
+    footer{
+      padding:16px 22px;
+      border-top:1px solid var(--border);
+      font-size:12px;
+      color:var(--muted);
+      display:flex;
+      justify-content:space-between;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <section class="card">
+      <header>
+        <div class="logo">
+          <img src="Taste_of_Asia_Logo.png" alt="Taste of Asia logo">
+        </div>
+        <div>
+          <h1>Review Reply Tool</h1>
+          <div class="subtitle">Internal staff tool • Polish replies only</div>
+        </div>
+      </header>
+
+      <main>
+        <h3>Daily workflow</h3>
+        <ol class="muted">
+          <li>Open Google Business Profile and take a clear screenshot of the review.</li>
+          <li>Click the button below and upload the screenshot.</li>
+          <li>Copy the generated reply and paste it into Google.</li>
+        </ol>
+
+        <a class="btn" href="https://chatgpt.com/g/g-693e7454b6748191ab7cedda145f8213-taste-of-asia-review-reply-agent" target="_blank">
+          Open Review Reply Agent
+        </a>
+      </main>
+    </section>
+
+    <aside class="card rules">
+      <h3>Rules (must follow)</h3>
+      <ul class="muted">
+        <li>Do not edit the generated reply.</li>
+        <li>Do not add emojis or contact details.</li>
+        <li>If review is unclear or sensitive, inform the manager.</li>
+      </ul>
+
+      <footer>
+        <span>Taste of Asia</span>
+        <span>Version 1.1</span>
+      </footer>
+    </aside>
+  </div>
+</body>
+</html>
